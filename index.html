@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#070823"><title>Essaim</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-title" content="Essaim">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<style>
+html{background:radial-gradient(ellipse 120% 60% at 50% -10%,#1e1b4b66,transparent 60%),
+radial-gradient(ellipse 90% 50% at 100% 110%,#3a247066,transparent 60%),#070823;min-height:100%}
+body{margin:0;font:16px -apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#e2e8f0}
+#box{max-width:340px;box-sizing:border-box;margin:10vh auto 0;padding:26px 22px 20px;background:linear-gradient(165deg,#1a1d4f,#0b0d2b);border-radius:28px;border:1px solid #96acff33;
+animation:entre .7s cubic-bezier(.2,.8,.2,1) both}
+.logo{display:block;margin:0 auto 2px;animation:flotte 5s ease-in-out infinite}
+.mot{height:42px;width:auto;overflow:visible}h1{margin:0;text-align:center;letter-spacing:-.01em}
+.sous{font:700 10.5px "Cascadia Mono",Consolas,monospace;letter-spacing:.1em;color:#b9a7ff;text-align:center;margin:4px 0 16px}
+.bots{display:flex;justify-content:space-between;margin:0 4px 16px}
+.bots svg{width:38px;height:38px;filter:saturate(.35) brightness(.7);transition:filter .4s;animation:flotte 2.6s ease-in-out infinite}
+.bots svg:nth-child(2){animation-delay:.3s}.bots svg:nth-child(3){animation-delay:.6s}.bots svg:nth-child(4){animation-delay:.9s}
+.bots svg:nth-child(5){animation-delay:1.2s}.bots svg:nth-child(6){animation-delay:1.5s}
+.eveil .bots svg{filter:none;animation:saute .6s ease-in-out infinite alternate}
+.yeux{transform-box:fill-box;transform-origin:center;animation:cligne 4s infinite}
+input,button{width:100%;box-sizing:border-box;font-size:17px;padding:13px;border-radius:14px;margin-top:8px}
+input{background:#0f1320;border:1px solid #2b3450;color:#f1f3ff;outline:none}input:focus{border-color:#b9a7ff;box-shadow:0 0 0 3px #b9a7ff33}
+button{background:#b9a7ff;color:#0a0c15;border:0;font-weight:800;letter-spacing:.02em}
+label{display:flex;gap:8px;align-items:center;font-size:13.5px;color:#a5abca;margin-top:12px}
+label input{width:auto;margin:0;accent-color:#b9a7ff}
+#err{color:#ff6482;font:700 13px "Cascadia Mono",Consolas,monospace;min-height:20px;margin-top:12px;text-align:center}
+#err.ok{color:#4fe3b8}
+.note{font-size:11.5px;color:#7d84a8;text-align:center;margin-top:6px;line-height:1.4}
+@keyframes entre{from{opacity:0;transform:translateY(18px)}}
+@keyframes flotte{50%{transform:translateY(-4px)}}@keyframes saute{to{transform:translateY(-9px)}}
+@keyframes cligne{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<div id="box"><svg class="logo" viewBox="0 0 100 100" width="104" height="104" aria-hidden="true"><g class="tour" fill="#8f96c4" opacity=".75"><circle cx="50.0" cy="7.0" r="3.4"/><circle cx="67.5" cy="10.7" r="3.4"/><circle cx="82.0" cy="21.2" r="3.4"/><circle cx="90.9" cy="36.7" r="3.4"/><circle cx="92.8" cy="54.5" r="3.4"/><circle cx="87.2" cy="71.5" r="3.4"/><circle cx="75.3" cy="84.8" r="3.4"/><circle cx="58.9" cy="92.1" r="3.4"/><circle cx="41.1" cy="92.1" r="3.4"/><circle cx="24.7" cy="84.8" r="3.4"/><circle cx="12.8" cy="71.5" r="3.4"/><circle cx="7.2" cy="54.5" r="3.4"/><circle cx="9.1" cy="36.7" r="3.4"/><circle cx="18.0" cy="21.2" r="3.4"/><circle cx="32.5" cy="10.7" r="3.4"/></g><circle cx="50.0" cy="33.0" r="12.5" fill="#a78bfa"/><circle cx="64.7" cy="58.5" r="12.5" fill="#e7e9ff"/><circle cx="35.3" cy="58.5" r="12.5" fill="#8f96c4"/></svg><h1><svg class="mot" viewBox="-8 -46 540 154" role="img" aria-label="Essaim"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><path d="M54 0H0V100H54M0 49H46" transform="translate(0)"/><path d="M58 17C52 6 43 0 31 0C14 0 3 10 3 25C3 41 15 45.500 31 49.500C48 54 62 58.500 62 75C62 91 49 100 31 100C16 100 5 94 0 82" transform="translate(90)"/><path d="M58 17C52 6 43 0 31 0C14 0 3 10 3 25C3 41 15 45.500 31 49.500C48 54 62 58.500 62 75C62 91 49 100 31 100C16 100 5 94 0 82" transform="translate(188)"/><path d="M0 100L39 0L78 100M14.5 65H63.5" transform="translate(286)"/><path d="M0 0V100" transform="translate(400)"/><path d="M0 100V0L44 64L88 0V100" transform="translate(436)"/></g></svg></h1><div class="sous">TABLEAU PRIVÉ</div><div class="bots"><svg viewBox="0 0 40 40"><defs><radialGradient id="lg0" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".28" stop-color="#c084fc"/><stop offset="1" stop-color="#c084fc" stop-opacity=".55"/></radialGradient></defs><circle cx="20" cy="20" r="17" fill="url(#lg0)"/><g class="yeux" style="animation-delay:0.0s"><ellipse cx="14.5" cy="21" rx="3" ry="4.2" fill="#0b1020"/><ellipse cx="25.5" cy="21" rx="3" ry="4.2" fill="#0b1020"/><circle cx="15.5" cy="19.4" r="1.1" fill="#fff"/><circle cx="26.5" cy="19.4" r="1.1" fill="#fff"/></g></svg><svg viewBox="0 0 40 40"><defs><radialGradient id="lg1" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".28" stop-color="#fbbf24"/><stop offset="1" stop-color="#fbbf24" stop-opacity=".55"/></radialGradient></defs><circle cx="20" cy="20" r="17" fill="url(#lg1)"/><g class="yeux" style="animation-delay:0.7s"><ellipse cx="14.5" cy="21" rx="3" ry="4.2" fill="#0b1020"/><ellipse cx="25.5" cy="21" rx="3" ry="4.2" fill="#0b1020"/><circle cx="15.5" cy="19.4" r="1.1" fill="#fff"/><circle cx="26.5" cy="19.4" r="1.1" fill="#fff"/></g></svg><svg viewBox="0 0 40 40"><defs><radialGradient id="lg2" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".28" stop-color="#60a5fa"/><stop offset="1" stop-color="#60a5fa" stop-opacity=".55"/></radialGradient></defs><circle cx="20" cy="20" r="17" fill="url(#lg2)"/><g class="yeux" style="animation-delay:1.4s"><ellipse cx="14.5" cy="21" rx="3" ry="4.2" fill="#0b1020"/><ellipse cx="25.5" cy="21" rx="3" ry="4.2" fill="#0b1020"/><circle cx="15.5" cy="19.4" r="1.1" fill="#fff"/><circle cx="26.5" cy="19.4" r="1.1" fill="#fff"/></g></svg><svg viewBox="0 0 40 40"><defs><radialGradient id="lg3" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".28" stop-color="#34d399"/><stop offset="1" stop-color="#34d399" stop-opacity=".55"/></radialGradient></defs><circle cx="20" cy="20" r="17" fill="url(#lg3)"/><g class="yeux" style="animation-delay:2.1s"><ellipse cx="14.5" cy="21" rx="3" ry="4.2" fill="#0b1020"/><ellipse cx="25.5" cy="21" rx="3" ry="4.2" fill="#0b1020"/><circle cx="15.5" cy="19.4" r="1.1" fill="#fff"/><circle cx="26.5" cy="19.4" r="1.1" fill="#fff"/></g></svg><svg viewBox="0 0 40 40"><defs><radialGradient id="lg4" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".28" stop-color="#fb7185"/><stop offset="1" stop-color="#fb7185" stop-opacity=".55"/></radialGradient></defs><circle cx="20" cy="20" r="17" fill="url(#lg4)"/><g class="yeux" style="animation-delay:2.8s"><ellipse cx="14.5" cy="21" rx="3" ry="4.2" fill="#0b1020"/><ellipse cx="25.5" cy="21" rx="3" ry="4.2" fill="#0b1020"/><circle cx="15.5" cy="19.4" r="1.1" fill="#fff"/><circle cx="26.5" cy="19.4" r="1.1" fill="#fff"/></g></svg><svg viewBox="0 0 40 40"><defs><radialGradient id="lg5" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".28" stop-color="#22d3ee"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".55"/></radialGradient></defs><circle cx="20" cy="20" r="17" fill="url(#lg5)"/><g class="yeux" style="animation-delay:3.5s"><ellipse cx="14.5" cy="21" rx="3" ry="4.2" fill="#0b1020"/><ellipse cx="25.5" cy="21" rx="3" ry="4.2" fill="#0b1020"/><circle cx="15.5" cy="19.4" r="1.1" fill="#fff"/><circle cx="26.5" cy="19.4" r="1.1" fill="#fff"/></g></svg></div>
+<form id="f"><input id="pw" type="password" autocomplete="current-password" placeholder="Mot de passe" required>
+<label><input id="keep" type="checkbox" checked> Rester connecté sur cet appareil</label>
+<button>Ouvrir</button></form><div id="err"></div>
+<div class="note">Le déchiffrement se fait sur ton téléphone · simulation, aucun ordre réel</div></div>
+<script>
+const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const hk = raw => crypto.subtle.importKey("raw", raw, {name: "HMAC", hash: "SHA-256"}, false, ["sign"]);
+async function unlock(pw) {
+  const e = await (await fetch("tableau.json?t=" + Date.now(), {cache: "no-store"})).json();
+  const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pw), "PBKDF2", false, ["deriveBits"]);
+  const bits = new Uint8Array(await crypto.subtle.deriveBits({name: "PBKDF2", salt: b64(e.salt), iterations: e.iter, hash: "SHA-256"}, base, 512));
+  const kEnc = await hk(bits.slice(0, 32)), kMac = await hk(bits.slice(32));
+  const nonce = b64(e.nonce), ct = b64(e.ct), want = b64(e.tag);
+  const m = new Uint8Array(nonce.length + ct.length); m.set(nonce); m.set(ct, nonce.length);
+  const tag = new Uint8Array(await crypto.subtle.sign("HMAC", kMac, m));
+  if (tag.length !== want.length || tag.some((x, i) => x !== want[i])) throw new Error("pw");
+  sessionStorage.setItem("sd_tag", e.tag);         // the page compares it with tableau.json to spot new data
+  const jobs = [];
+  for (let i = 0; i * 32 < ct.length; i++) {
+    const blk = new Uint8Array(nonce.length + 4); blk.set(nonce); new DataView(blk.buffer).setUint32(nonce.length, i);
+    jobs.push(crypto.subtle.sign("HMAC", kEnc, blk));
+  }
+  const ks = await Promise.all(jobs), out = new Uint8Array(ct.length);
+  ks.forEach((k, i) => { const u = new Uint8Array(k); for (let j = 0; j < 32 && i * 32 + j < ct.length; j++) out[i * 32 + j] = ct[i * 32 + j] ^ u[j]; });
+  return await new Response(new Blob([out]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+}
+async function go(pw, keep) {
+  const err = document.getElementById("err");
+  err.className = "ok"; err.textContent = "Les bots se réveillent…";
+  document.getElementById("box").classList.add("eveil");
+  try {
+    const html = await unlock(pw);
+    if (keep) localStorage.setItem("sd_pw", pw); else sessionStorage.setItem("sd_pw", pw);
+    document.open(); document.write(html); document.close();
+  } catch (x) {
+    localStorage.removeItem("sd_pw"); sessionStorage.removeItem("sd_pw");
+    document.getElementById("box").classList.remove("eveil"); err.className = "";
+    err.textContent = x.message === "pw" ? "Mot de passe incorrect." : "Tableau indisponible pour l'instant, réessaie dans un moment.";
+  }
+}
+document.getElementById("f").onsubmit = ev => { ev.preventDefault(); go(document.getElementById("pw").value, document.getElementById("keep").checked); };
+const saved = localStorage.getItem("sd_pw") || sessionStorage.getItem("sd_pw");
+if (saved) go(saved, !!localStorage.getItem("sd_pw"));
+</script></body></html>
